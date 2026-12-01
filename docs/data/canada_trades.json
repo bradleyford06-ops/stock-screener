@@ -15,8 +15,8 @@
       "entry_details": {
         "composite_score": "Score 39/100 \u2014 RSI 54.4, volume 0.9x avg"
       },
-      "last_price": 1.43,
-      "last_checked": "2026-11-27",
+      "last_price": 1.42,
+      "last_checked": "2026-12-01",
       "on_list": true
     },
     {
@@ -34,8 +34,8 @@
       "entry_details": {
         "composite_score": "Score 39/100 \u2014 RSI 62.6, volume 0.6x avg"
       },
-      "last_price": 3.049999952316284,
-      "last_checked": "2026-11-27",
+      "last_price": 3.0799999237060547,
+      "last_checked": "2026-12-01",
       "on_list": false
     },
     {
@@ -54,7 +54,7 @@
         "composite_score": "Score 41/100 \u2014 RSI 59.4, volume 0.9x avg"
       },
       "last_price": 0.6800000071525574,
-      "last_checked": "2026-11-27",
+      "last_checked": "2026-12-01",
       "on_list": false
     },
     {
@@ -72,8 +72,8 @@
       "entry_details": {
         "composite_score": "Score 39/100 \u2014 RSI 69.0, volume 1.3x avg"
       },
-      "last_price": 2.569999933242798,
-      "last_checked": "2026-11-27",
+      "last_price": 2.5899999141693115,
+      "last_checked": "2026-12-01",
       "on_list": false
     },
     {
@@ -91,8 +91,8 @@
       "entry_details": {
         "composite_score": "Score 44/100 \u2014 RSI 55.5, volume 0.6x avg"
       },
-      "last_price": 0.949999988079071,
-      "last_checked": "2026-11-27",
+      "last_price": 0.9800000190734863,
+      "last_checked": "2026-12-01",
       "on_list": false
     },
     {
@@ -110,8 +110,8 @@
       "entry_details": {
         "composite_score": "Score 41/100 \u2014 RSI 57.3, volume 0.7x avg"
       },
-      "last_price": 0.5699999928474426,
-      "last_checked": "2026-11-27",
+      "last_price": 0.5649999976158142,
+      "last_checked": "2026-12-01",
       "on_list": false
     },
     {
@@ -129,8 +129,8 @@
       "entry_details": {
         "composite_score": "Score 39/100 \u2014 RSI 32.8, volume 3.3x avg"
       },
-      "last_price": 10.180000305175781,
-      "last_checked": "2026-11-27",
+      "last_price": 10.100000381469727,
+      "last_checked": "2026-12-01",
       "on_list": false
     },
     {
@@ -148,8 +148,8 @@
       "entry_details": {
         "composite_score": "Score 44/100 \u2014 RSI 79.8, volume 1.8x avg"
       },
-      "last_price": 23.209999084472656,
-      "last_checked": "2026-11-27",
+      "last_price": 23.149999618530273,
+      "last_checked": "2026-12-01",
       "on_list": false
     },
     {
@@ -167,9 +167,9 @@
       "entry_details": {
         "composite_score": "Score 43/100 \u2014 RSI 31.7, volume 5.0x avg"
       },
-      "last_price": 0.22,
-      "last_checked": "2026-11-27",
-      "on_list": true
+      "last_price": 0.20000000298023224,
+      "last_checked": "2026-12-01",
+      "on_list": false
     },
     {
       "ticker": "GG.V",
@@ -186,9 +186,9 @@
       "entry_details": {
         "composite_score": "Score 43/100 \u2014 RSI 33.7, volume 3.8x avg"
       },
-      "last_price": 2.33,
-      "last_checked": "2026-11-27",
-      "on_list": true
+      "last_price": 2.380000114440918,
+      "last_checked": "2026-12-01",
+      "on_list": false
     },
     {
       "ticker": "SM.V",
@@ -205,9 +205,9 @@
       "entry_details": {
         "composite_score": "Score 43/100 \u2014 RSI 41.4, volume 3.3x avg"
       },
-      "last_price": 1.23,
-      "last_checked": "2026-11-27",
-      "on_list": true
+      "last_price": 1.149999976158142,
+      "last_checked": "2026-12-01",
+      "on_list": false
     },
     {
       "ticker": "SBI.TO",
@@ -224,8 +224,8 @@
       "entry_details": {
         "composite_score": "Score 35/100 \u2014 RSI 26.4, volume 2.9x avg"
       },
-      "last_price": 3.069999933242798,
-      "last_checked": "2026-11-27",
+      "last_price": 2.9000000953674316,
+      "last_checked": "2026-12-01",
       "on_list": false
     },
     {
@@ -243,8 +243,8 @@
       "entry_details": {
         "composite_score": "Score 34/100 \u2014 RSI 31.7, volume 11.1x avg"
       },
-      "last_price": 0.3824999928474426,
-      "last_checked": "2026-11-27",
+      "last_price": 0.4099999964237213,
+      "last_checked": "2026-12-01",
       "on_list": false
     },
     {
@@ -262,8 +262,8 @@
       "entry_details": {
         "composite_score": "Score 32/100 \u2014 RSI 29.8, volume 3.1x avg"
       },
-      "last_price": 1.2599999904632568,
-      "last_checked": "2026-11-27",
+      "last_price": 1.190000057220459,
+      "last_checked": "2026-12-01",
       "on_list": false
     },
     {
@@ -281,28 +281,9 @@
       "entry_details": {
         "composite_score": "Score 33/100 \u2014 RSI 46.9, volume 8.9x avg"
       },
-      "last_price": 0.44999998807907104,
-      "last_checked": "2026-11-27",
+      "last_price": 0.4000000059604645,
+      "last_checked": "2026-12-01",
       "on_list": false
-    },
-    {
-      "ticker": "MDP.TO",
-      "name": "Medexus Pharmaceuticals Inc.",
-      "screener": "canada",
-      "strategy": "Watch List",
-      "exchange": "TSX",
-      "entry_date": "2026-11-24",
-      "entry_price": 5.74,
-      "entry_score": 32,
-      "entry_signals": {
-        "composite_score": 32
-      },
-      "entry_details": {
-        "composite_score": "Score 32/100 \u2014 RSI 60.8, volume 1.8x avg"
-      },
-      "last_price": 6.85,
-      "last_checked": "2026-11-27",
-      "on_list": true
     },
     {
       "ticker": "VHI.TO",
@@ -319,8 +300,8 @@
       "entry_details": {
         "composite_score": "Score 31/100 \u2014 RSI 35.8, volume 0.6x avg"
       },
-      "last_price": 6.380000114440918,
-      "last_checked": "2026-11-27",
+      "last_price": 6.349999904632568,
+      "last_checked": "2026-12-01",
       "on_list": false
     },
     {
@@ -338,27 +319,8 @@
       "entry_details": {
         "composite_score": "Score 55/100 \u2014 RSI 67.8, volume 0.7x avg"
       },
-      "last_price": 5.85,
-      "last_checked": "2026-11-27",
-      "on_list": true
-    },
-    {
-      "ticker": "MLP.V",
-      "name": "Millennial Potash Corp.",
-      "screener": "canada",
-      "strategy": "Swing Trade",
-      "exchange": "TSX-V",
-      "entry_date": "2026-11-27",
-      "entry_price": 2.39,
-      "entry_score": 47,
-      "entry_signals": {
-        "composite_score": 47
-      },
-      "entry_details": {
-        "composite_score": "Score 47/100 \u2014 RSI 64.3, volume 0.6x avg"
-      },
-      "last_price": 2.39,
-      "last_checked": "2026-11-27",
+      "last_price": 5.75,
+      "last_checked": "2026-12-01",
       "on_list": true
     },
     {
@@ -376,8 +338,8 @@
       "entry_details": {
         "composite_score": "Score 44/100 \u2014 RSI 64.5, volume 0.7x avg"
       },
-      "last_price": 2.5,
-      "last_checked": "2026-11-27",
+      "last_price": 2.51,
+      "last_checked": "2026-12-01",
       "on_list": true
     },
     {
@@ -395,8 +357,8 @@
       "entry_details": {
         "composite_score": "Score 41/100 \u2014 RSI 58.0, volume 1.2x avg"
       },
-      "last_price": 19.12,
-      "last_checked": "2026-11-27",
+      "last_price": 19.44,
+      "last_checked": "2026-12-01",
       "on_list": true
     },
     {
@@ -414,8 +376,122 @@
       "entry_details": {
         "composite_score": "Score 37/100 \u2014 RSI 61.2, volume 0.7x avg"
       },
-      "last_price": 0.96,
-      "last_checked": "2026-11-27",
+      "last_price": 0.9399999976158142,
+      "last_checked": "2026-12-01",
+      "on_list": false
+    },
+    {
+      "ticker": "ADY.V",
+      "name": "Adyton Resources Corporation",
+      "screener": "canada",
+      "strategy": "Swing Trade",
+      "exchange": "TSX-V",
+      "entry_date": "2026-12-01",
+      "entry_price": 0.38,
+      "entry_score": 63,
+      "entry_signals": {
+        "composite_score": 63
+      },
+      "entry_details": {
+        "composite_score": "Score 63/100 \u2014 RSI 60.8, volume 11.3x avg"
+      },
+      "last_price": 0.38,
+      "last_checked": "2026-12-01",
+      "on_list": true
+    },
+    {
+      "ticker": "ROS.V",
+      "name": "Roscan Gold Corporation",
+      "screener": "canada",
+      "strategy": "Swing Trade",
+      "exchange": "TSX-V",
+      "entry_date": "2026-12-01",
+      "entry_price": 0.175,
+      "entry_score": 56,
+      "entry_signals": {
+        "composite_score": 56
+      },
+      "entry_details": {
+        "composite_score": "Score 56/100 \u2014 RSI 66.5, volume 13.2x avg"
+      },
+      "last_price": 0.175,
+      "last_checked": "2026-12-01",
+      "on_list": true
+    },
+    {
+      "ticker": "CWEB.TO",
+      "name": "Charlotte's Web Holdings, Inc.",
+      "screener": "canada",
+      "strategy": "Swing Trade",
+      "exchange": "TSX",
+      "entry_date": "2026-12-01",
+      "entry_price": 0.375,
+      "entry_score": 50,
+      "entry_signals": {
+        "composite_score": 50
+      },
+      "entry_details": {
+        "composite_score": "Score 50/100 \u2014 RSI 65.0, volume 3.2x avg"
+      },
+      "last_price": 0.375,
+      "last_checked": "2026-12-01",
+      "on_list": true
+    },
+    {
+      "ticker": "QNC.V",
+      "name": "Quantum eMotion Corp.",
+      "screener": "canada",
+      "strategy": "Swing Trade",
+      "exchange": "TSX-V",
+      "entry_date": "2026-12-01",
+      "entry_price": 1.59,
+      "entry_score": 49,
+      "entry_signals": {
+        "composite_score": 49
+      },
+      "entry_details": {
+        "composite_score": "Score 49/100 \u2014 RSI 57.1, volume 3.4x avg"
+      },
+      "last_price": 1.59,
+      "last_checked": "2026-12-01",
+      "on_list": true
+    },
+    {
+      "ticker": "APM.TO",
+      "name": "Andean Precious Metals Corp.",
+      "screener": "canada",
+      "strategy": "Position Trade",
+      "exchange": "TSX",
+      "entry_date": "2026-12-01",
+      "entry_price": 4.95,
+      "entry_score": 43,
+      "entry_signals": {
+        "composite_score": 43
+      },
+      "entry_details": {
+        "composite_score": "Score 43/100 \u2014 RSI 54.5, volume 3.1x avg"
+      },
+      "last_price": 4.95,
+      "last_checked": "2026-12-01",
+      "on_list": true
+    },
+    {
+      "ticker": "XLY.TO",
+      "name": "Auxly Cannabis Group Inc.",
+      "screener": "canada",
+      "strategy": "Position Trade",
+      "exchange": "TSX",
+      "entry_date": "2026-12-01",
+      "entry_price": 3.98,
+      "entry_score": 41,
+      "entry_signals": {
+        "composite_score": 41
+      },
+      "entry_details": {
+        "composite_score": "Score 41/100 \u2014 RSI 65.4, volume 0.7x avg"
+      },
+      "last_price": 3.98,
+      "last_checked": "2026-12-01",
       "on_list": true
     }
   ],
@@ -3804,6 +3880,50 @@
       },
       "entry_details": {
         "composite_score": "Score 47/100 \u2014 RSI 60.4, volume 1.4x avg"
+      },
+      "top_signal": "composite_score",
+      "exit_reason": "dropped_off_list"
+    },
+    {
+      "ticker": "MDP.TO",
+      "name": "Medexus Pharmaceuticals Inc.",
+      "screener": "canada",
+      "strategy": "Watch List",
+      "exchange": "TSX",
+      "entry_date": "2026-11-24",
+      "exit_date": "2026-12-01",
+      "entry_price": 5.74,
+      "exit_price": 6.85,
+      "return_pct": 19.34,
+      "days_held": 7,
+      "entry_score": 32,
+      "entry_signals": {
+        "composite_score": 32
+      },
+      "entry_details": {
+        "composite_score": "Score 32/100 \u2014 RSI 60.8, volume 1.8x avg"
+      },
+      "top_signal": "composite_score",
+      "exit_reason": "dropped_off_list"
+    },
+    {
+      "ticker": "MLP.V",
+      "name": "Millennial Potash Corp.",
+      "screener": "canada",
+      "strategy": "Swing Trade",
+      "exchange": "TSX-V",
+      "entry_date": "2026-11-27",
+      "exit_date": "2026-12-01",
+      "entry_price": 2.39,
+      "exit_price": 2.24,
+      "return_pct": -6.28,
+      "days_held": 4,
+      "entry_score": 47,
+      "entry_signals": {
+        "composite_score": 47
+      },
+      "entry_details": {
+        "composite_score": "Score 47/100 \u2014 RSI 64.3, volume 0.6x avg"
       },
       "top_signal": "composite_score",
       "exit_reason": "dropped_off_list"
