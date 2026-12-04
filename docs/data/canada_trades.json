@@ -1,44 +1,6 @@
 {
   "active": [
     {
-      "ticker": "WI.V",
-      "name": "The Western Investment Company of Canada Limited",
-      "screener": "canada",
-      "strategy": "Position Trade",
-      "exchange": "TSX-V",
-      "entry_date": "2026-10-23",
-      "entry_price": 1.1,
-      "entry_score": 39,
-      "entry_signals": {
-        "composite_score": 39
-      },
-      "entry_details": {
-        "composite_score": "Score 39/100 \u2014 RSI 54.4, volume 0.9x avg"
-      },
-      "last_price": 1.42,
-      "last_checked": "2026-12-01",
-      "on_list": true
-    },
-    {
-      "ticker": "GEO.TO",
-      "name": "Geodrill Limited",
-      "screener": "canada",
-      "strategy": "Position Trade",
-      "exchange": "TSX",
-      "entry_date": "2026-11-02",
-      "entry_price": 2.9,
-      "entry_score": 39,
-      "entry_signals": {
-        "composite_score": 39
-      },
-      "entry_details": {
-        "composite_score": "Score 39/100 \u2014 RSI 62.6, volume 0.6x avg"
-      },
-      "last_price": 3.0799999237060547,
-      "last_checked": "2026-12-01",
-      "on_list": false
-    },
-    {
       "ticker": "ARIC.V",
       "name": "Awal\u00e9 Resources Limited",
       "screener": "canada",
@@ -53,8 +15,8 @@
       "entry_details": {
         "composite_score": "Score 41/100 \u2014 RSI 59.4, volume 0.9x avg"
       },
-      "last_price": 0.6800000071525574,
-      "last_checked": "2026-12-01",
+      "last_price": 0.75,
+      "last_checked": "2026-12-04",
       "on_list": false
     },
     {
@@ -72,8 +34,8 @@
       "entry_details": {
         "composite_score": "Score 39/100 \u2014 RSI 69.0, volume 1.3x avg"
       },
-      "last_price": 2.5899999141693115,
-      "last_checked": "2026-12-01",
+      "last_price": 2.5299999713897705,
+      "last_checked": "2026-12-04",
       "on_list": false
     },
     {
@@ -91,9 +53,9 @@
       "entry_details": {
         "composite_score": "Score 44/100 \u2014 RSI 55.5, volume 0.6x avg"
       },
-      "last_price": 0.9800000190734863,
-      "last_checked": "2026-12-01",
-      "on_list": false
+      "last_price": 1.03,
+      "last_checked": "2026-12-04",
+      "on_list": true
     },
     {
       "ticker": "RECO.V",
@@ -110,8 +72,8 @@
       "entry_details": {
         "composite_score": "Score 41/100 \u2014 RSI 57.3, volume 0.7x avg"
       },
-      "last_price": 0.5649999976158142,
-      "last_checked": "2026-12-01",
+      "last_price": 0.6100000143051147,
+      "last_checked": "2026-12-04",
       "on_list": false
     },
     {
@@ -129,8 +91,8 @@
       "entry_details": {
         "composite_score": "Score 39/100 \u2014 RSI 32.8, volume 3.3x avg"
       },
-      "last_price": 10.100000381469727,
-      "last_checked": "2026-12-01",
+      "last_price": 10.619999885559082,
+      "last_checked": "2026-12-04",
       "on_list": false
     },
     {
@@ -148,8 +110,8 @@
       "entry_details": {
         "composite_score": "Score 44/100 \u2014 RSI 79.8, volume 1.8x avg"
       },
-      "last_price": 23.149999618530273,
-      "last_checked": "2026-12-01",
+      "last_price": 23.690000534057617,
+      "last_checked": "2026-12-04",
       "on_list": false
     },
     {
@@ -167,27 +129,8 @@
       "entry_details": {
         "composite_score": "Score 43/100 \u2014 RSI 31.7, volume 5.0x avg"
       },
-      "last_price": 0.20000000298023224,
-      "last_checked": "2026-12-01",
-      "on_list": false
-    },
-    {
-      "ticker": "GG.V",
-      "name": "Golconda Gold Ltd.",
-      "screener": "canada",
-      "strategy": "Position Trade",
-      "exchange": "TSX-V",
-      "entry_date": "2026-11-20",
-      "entry_price": 2.5,
-      "entry_score": 43,
-      "entry_signals": {
-        "composite_score": 43
-      },
-      "entry_details": {
-        "composite_score": "Score 43/100 \u2014 RSI 33.7, volume 3.8x avg"
-      },
-      "last_price": 2.380000114440918,
-      "last_checked": "2026-12-01",
+      "last_price": 0.2150000035762787,
+      "last_checked": "2026-12-04",
       "on_list": false
     },
     {
@@ -205,9 +148,9 @@
       "entry_details": {
         "composite_score": "Score 43/100 \u2014 RSI 41.4, volume 3.3x avg"
       },
-      "last_price": 1.149999976158142,
-      "last_checked": "2026-12-01",
-      "on_list": false
+      "last_price": 1.23,
+      "last_checked": "2026-12-04",
+      "on_list": true
     },
     {
       "ticker": "SBI.TO",
@@ -224,8 +167,8 @@
       "entry_details": {
         "composite_score": "Score 35/100 \u2014 RSI 26.4, volume 2.9x avg"
       },
-      "last_price": 2.9000000953674316,
-      "last_checked": "2026-12-01",
+      "last_price": 3.0,
+      "last_checked": "2026-12-04",
       "on_list": false
     },
     {
@@ -243,8 +186,8 @@
       "entry_details": {
         "composite_score": "Score 34/100 \u2014 RSI 31.7, volume 11.1x avg"
       },
-      "last_price": 0.4099999964237213,
-      "last_checked": "2026-12-01",
+      "last_price": 0.4699999988079071,
+      "last_checked": "2026-12-04",
       "on_list": false
     },
     {
@@ -262,8 +205,8 @@
       "entry_details": {
         "composite_score": "Score 32/100 \u2014 RSI 29.8, volume 3.1x avg"
       },
-      "last_price": 1.190000057220459,
-      "last_checked": "2026-12-01",
+      "last_price": 1.2300000190734863,
+      "last_checked": "2026-12-04",
       "on_list": false
     },
     {
@@ -281,8 +224,8 @@
       "entry_details": {
         "composite_score": "Score 33/100 \u2014 RSI 46.9, volume 8.9x avg"
       },
-      "last_price": 0.4000000059604645,
-      "last_checked": "2026-12-01",
+      "last_price": 0.375,
+      "last_checked": "2026-12-04",
       "on_list": false
     },
     {
@@ -300,28 +243,9 @@
       "entry_details": {
         "composite_score": "Score 31/100 \u2014 RSI 35.8, volume 0.6x avg"
       },
-      "last_price": 6.349999904632568,
-      "last_checked": "2026-12-01",
+      "last_price": 6.769999980926514,
+      "last_checked": "2026-12-04",
       "on_list": false
-    },
-    {
-      "ticker": "DNG.TO",
-      "name": "Dynacor Group Inc.",
-      "screener": "canada",
-      "strategy": "Swing Trade",
-      "exchange": "TSX",
-      "entry_date": "2026-11-27",
-      "entry_price": 5.85,
-      "entry_score": 55,
-      "entry_signals": {
-        "composite_score": 55
-      },
-      "entry_details": {
-        "composite_score": "Score 55/100 \u2014 RSI 67.8, volume 0.7x avg"
-      },
-      "last_price": 5.75,
-      "last_checked": "2026-12-01",
-      "on_list": true
     },
     {
       "ticker": "THNC.TO",
@@ -338,9 +262,9 @@
       "entry_details": {
         "composite_score": "Score 44/100 \u2014 RSI 64.5, volume 0.7x avg"
       },
-      "last_price": 2.51,
-      "last_checked": "2026-12-01",
-      "on_list": true
+      "last_price": 2.569999933242798,
+      "last_checked": "2026-12-04",
+      "on_list": false
     },
     {
       "ticker": "KITS.TO",
@@ -357,8 +281,8 @@
       "entry_details": {
         "composite_score": "Score 41/100 \u2014 RSI 58.0, volume 1.2x avg"
       },
-      "last_price": 19.44,
-      "last_checked": "2026-12-01",
+      "last_price": 20.68,
+      "last_checked": "2026-12-04",
       "on_list": true
     },
     {
@@ -376,8 +300,8 @@
       "entry_details": {
         "composite_score": "Score 37/100 \u2014 RSI 61.2, volume 0.7x avg"
       },
-      "last_price": 0.9399999976158142,
-      "last_checked": "2026-12-01",
+      "last_price": 0.9700000286102295,
+      "last_checked": "2026-12-04",
       "on_list": false
     },
     {
@@ -395,65 +319,8 @@
       "entry_details": {
         "composite_score": "Score 63/100 \u2014 RSI 60.8, volume 11.3x avg"
       },
-      "last_price": 0.38,
-      "last_checked": "2026-12-01",
-      "on_list": true
-    },
-    {
-      "ticker": "ROS.V",
-      "name": "Roscan Gold Corporation",
-      "screener": "canada",
-      "strategy": "Swing Trade",
-      "exchange": "TSX-V",
-      "entry_date": "2026-12-01",
-      "entry_price": 0.175,
-      "entry_score": 56,
-      "entry_signals": {
-        "composite_score": 56
-      },
-      "entry_details": {
-        "composite_score": "Score 56/100 \u2014 RSI 66.5, volume 13.2x avg"
-      },
-      "last_price": 0.175,
-      "last_checked": "2026-12-01",
-      "on_list": true
-    },
-    {
-      "ticker": "CWEB.TO",
-      "name": "Charlotte's Web Holdings, Inc.",
-      "screener": "canada",
-      "strategy": "Swing Trade",
-      "exchange": "TSX",
-      "entry_date": "2026-12-01",
-      "entry_price": 0.375,
-      "entry_score": 50,
-      "entry_signals": {
-        "composite_score": 50
-      },
-      "entry_details": {
-        "composite_score": "Score 50/100 \u2014 RSI 65.0, volume 3.2x avg"
-      },
-      "last_price": 0.375,
-      "last_checked": "2026-12-01",
-      "on_list": true
-    },
-    {
-      "ticker": "QNC.V",
-      "name": "Quantum eMotion Corp.",
-      "screener": "canada",
-      "strategy": "Swing Trade",
-      "exchange": "TSX-V",
-      "entry_date": "2026-12-01",
-      "entry_price": 1.59,
-      "entry_score": 49,
-      "entry_signals": {
-        "composite_score": 49
-      },
-      "entry_details": {
-        "composite_score": "Score 49/100 \u2014 RSI 57.1, volume 3.4x avg"
-      },
-      "last_price": 1.59,
-      "last_checked": "2026-12-01",
+      "last_price": 0.41,
+      "last_checked": "2026-12-04",
       "on_list": true
     },
     {
@@ -471,9 +338,9 @@
       "entry_details": {
         "composite_score": "Score 43/100 \u2014 RSI 54.5, volume 3.1x avg"
       },
-      "last_price": 4.95,
-      "last_checked": "2026-12-01",
-      "on_list": true
+      "last_price": 4.619999885559082,
+      "last_checked": "2026-12-04",
+      "on_list": false
     },
     {
       "ticker": "XLY.TO",
@@ -490,8 +357,103 @@
       "entry_details": {
         "composite_score": "Score 41/100 \u2014 RSI 65.4, volume 0.7x avg"
       },
-      "last_price": 3.98,
-      "last_checked": "2026-12-01",
+      "last_price": 4.059999942779541,
+      "last_checked": "2026-12-04",
+      "on_list": false
+    },
+    {
+      "ticker": "S.TO",
+      "name": "Sherritt International Corporation",
+      "screener": "canada",
+      "strategy": "Swing Trade",
+      "exchange": "TSX",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.26,
+      "entry_score": 50,
+      "entry_signals": {
+        "composite_score": 50
+      },
+      "entry_details": {
+        "composite_score": "Score 50/100 \u2014 RSI 68.0, volume 2.3x avg"
+      },
+      "last_price": 0.26,
+      "last_checked": "2026-12-04",
+      "on_list": true
+    },
+    {
+      "ticker": "ONE.V",
+      "name": "01 Quantum Inc.",
+      "screener": "canada",
+      "strategy": "Swing Trade",
+      "exchange": "TSX-V",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.48,
+      "entry_score": 49,
+      "entry_signals": {
+        "composite_score": 49
+      },
+      "entry_details": {
+        "composite_score": "Score 49/100 \u2014 RSI 58.0, volume 4.0x avg"
+      },
+      "last_price": 0.48,
+      "last_checked": "2026-12-04",
+      "on_list": true
+    },
+    {
+      "ticker": "OGO.V",
+      "name": "Organto Foods Inc.",
+      "screener": "canada",
+      "strategy": "Position Trade",
+      "exchange": "TSX-V",
+      "entry_date": "2026-12-04",
+      "entry_price": 0.35,
+      "entry_score": 46,
+      "entry_signals": {
+        "composite_score": 46
+      },
+      "entry_details": {
+        "composite_score": "Score 46/100 \u2014 RSI 60.6, volume 1.8x avg"
+      },
+      "last_price": 0.35,
+      "last_checked": "2026-12-04",
+      "on_list": true
+    },
+    {
+      "ticker": "NURS.V",
+      "name": "Hydreight Technologies Inc.",
+      "screener": "canada",
+      "strategy": "Position Trade",
+      "exchange": "TSX-V",
+      "entry_date": "2026-12-04",
+      "entry_price": 3.84,
+      "entry_score": 44,
+      "entry_signals": {
+        "composite_score": 44
+      },
+      "entry_details": {
+        "composite_score": "Score 44/100 \u2014 RSI 66.7, volume 1.3x avg"
+      },
+      "last_price": 3.84,
+      "last_checked": "2026-12-04",
+      "on_list": true
+    },
+    {
+      "ticker": "CVO.TO",
+      "name": "Coveo Solutions Inc.",
+      "screener": "canada",
+      "strategy": "Position Trade",
+      "exchange": "TSX",
+      "entry_date": "2026-12-04",
+      "entry_price": 4.91,
+      "entry_score": 42,
+      "entry_signals": {
+        "composite_score": 42
+      },
+      "entry_details": {
+        "composite_score": "Score 42/100 \u2014 RSI 58.1, volume 0.8x avg"
+      },
+      "last_price": 4.91,
+      "last_checked": "2026-12-04",
       "on_list": true
     }
   ],
@@ -3924,6 +3886,160 @@
       },
       "entry_details": {
         "composite_score": "Score 47/100 \u2014 RSI 64.3, volume 0.6x avg"
+      },
+      "top_signal": "composite_score",
+      "exit_reason": "dropped_off_list"
+    },
+    {
+      "ticker": "WI.V",
+      "name": "The Western Investment Company of Canada Limited",
+      "screener": "canada",
+      "strategy": "Position Trade",
+      "exchange": "TSX-V",
+      "entry_date": "2026-10-23",
+      "exit_date": "2026-12-04",
+      "entry_price": 1.1,
+      "exit_price": 1.33,
+      "return_pct": 20.91,
+      "days_held": 42,
+      "entry_score": 39,
+      "entry_signals": {
+        "composite_score": 39
+      },
+      "entry_details": {
+        "composite_score": "Score 39/100 \u2014 RSI 54.4, volume 0.9x avg"
+      },
+      "top_signal": "composite_score",
+      "exit_reason": "dropped_off_list"
+    },
+    {
+      "ticker": "GEO.TO",
+      "name": "Geodrill Limited",
+      "screener": "canada",
+      "strategy": "Position Trade",
+      "exchange": "TSX",
+      "entry_date": "2026-11-02",
+      "exit_date": "2026-12-04",
+      "entry_price": 2.9,
+      "exit_price": 3.155,
+      "return_pct": 8.79,
+      "days_held": 32,
+      "entry_score": 39,
+      "entry_signals": {
+        "composite_score": 39
+      },
+      "entry_details": {
+        "composite_score": "Score 39/100 \u2014 RSI 62.6, volume 0.6x avg"
+      },
+      "top_signal": "composite_score",
+      "exit_reason": "dropped_off_list"
+    },
+    {
+      "ticker": "GG.V",
+      "name": "Golconda Gold Ltd.",
+      "screener": "canada",
+      "strategy": "Position Trade",
+      "exchange": "TSX-V",
+      "entry_date": "2026-11-20",
+      "exit_date": "2026-12-04",
+      "entry_price": 2.5,
+      "exit_price": 1.83,
+      "return_pct": -26.8,
+      "days_held": 14,
+      "entry_score": 43,
+      "entry_signals": {
+        "composite_score": 43
+      },
+      "entry_details": {
+        "composite_score": "Score 43/100 \u2014 RSI 33.7, volume 3.8x avg"
+      },
+      "top_signal": "composite_score",
+      "exit_reason": "stop_loss"
+    },
+    {
+      "ticker": "DNG.TO",
+      "name": "Dynacor Group Inc.",
+      "screener": "canada",
+      "strategy": "Swing Trade",
+      "exchange": "TSX",
+      "entry_date": "2026-11-27",
+      "exit_date": "2026-12-04",
+      "entry_price": 5.85,
+      "exit_price": 5.73,
+      "return_pct": -2.05,
+      "days_held": 7,
+      "entry_score": 55,
+      "entry_signals": {
+        "composite_score": 55
+      },
+      "entry_details": {
+        "composite_score": "Score 55/100 \u2014 RSI 67.8, volume 0.7x avg"
+      },
+      "top_signal": "composite_score",
+      "exit_reason": "dropped_off_list"
+    },
+    {
+      "ticker": "ROS.V",
+      "name": "Roscan Gold Corporation",
+      "screener": "canada",
+      "strategy": "Swing Trade",
+      "exchange": "TSX-V",
+      "entry_date": "2026-12-01",
+      "exit_date": "2026-12-04",
+      "entry_price": 0.175,
+      "exit_price": 0.185,
+      "return_pct": 5.71,
+      "days_held": 3,
+      "entry_score": 56,
+      "entry_signals": {
+        "composite_score": 56
+      },
+      "entry_details": {
+        "composite_score": "Score 56/100 \u2014 RSI 66.5, volume 13.2x avg"
+      },
+      "top_signal": "composite_score",
+      "exit_reason": "dropped_off_list"
+    },
+    {
+      "ticker": "CWEB.TO",
+      "name": "Charlotte's Web Holdings, Inc.",
+      "screener": "canada",
+      "strategy": "Swing Trade",
+      "exchange": "TSX",
+      "entry_date": "2026-12-01",
+      "exit_date": "2026-12-04",
+      "entry_price": 0.375,
+      "exit_price": 0.375,
+      "return_pct": 0.0,
+      "days_held": 3,
+      "entry_score": 50,
+      "entry_signals": {
+        "composite_score": 50
+      },
+      "entry_details": {
+        "composite_score": "Score 50/100 \u2014 RSI 65.0, volume 3.2x avg"
+      },
+      "top_signal": "composite_score",
+      "exit_reason": "dropped_off_list"
+    },
+    {
+      "ticker": "QNC.V",
+      "name": "Quantum eMotion Corp.",
+      "screener": "canada",
+      "strategy": "Swing Trade",
+      "exchange": "TSX-V",
+      "entry_date": "2026-12-01",
+      "exit_date": "2026-12-04",
+      "entry_price": 1.59,
+      "exit_price": 2.24,
+      "return_pct": 40.88,
+      "days_held": 3,
+      "entry_score": 49,
+      "entry_signals": {
+        "composite_score": 49
+      },
+      "entry_details": {
+        "composite_score": "Score 49/100 \u2014 RSI 57.1, volume 3.4x avg"
       },
       "top_signal": "composite_score",
       "exit_reason": "dropped_off_list"

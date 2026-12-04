@@ -1,176 +1,179 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-04",
   "current": [
     {
       "rank": 1,
-      "ticker": "ADY.V",
-      "name": "Adyton Resources Corporation",
-      "score": 63,
-      "price": 0.38,
-      "market_cap": 123952912,
+      "ticker": "KITS.TO",
+      "name": "Kits Eyecare Ltd.",
+      "score": 62,
+      "price": 20.68,
+      "market_cap": 702433664,
       "strategy": "Swing Trade",
-      "exchange": "TSX-V",
+      "exchange": "TSX",
       "scores": {
-        "composite_score": 63
+        "composite_score": 62
       },
       "details": {
-        "composite_score": "Technical score 63/100 \u2014 RSI 61, volume 11.3x avg. Swing Trade signal."
+        "composite_score": "Technical score 62/100 \u2014 RSI 66, volume 1.0x avg. Swing Trade signal."
       }
     },
     {
       "rank": 2,
-      "ticker": "ROS.V",
-      "name": "Roscan Gold Corporation",
-      "score": 56,
-      "price": 0.175,
-      "market_cap": 79343592,
-      "strategy": "Swing Trade",
+      "ticker": "GG.V",
+      "name": "Golconda Gold Ltd.",
+      "score": 51,
+      "price": 1.83,
+      "market_cap": 130971112,
+      "strategy": "Position Trade",
       "exchange": "TSX-V",
       "scores": {
-        "composite_score": 56
+        "composite_score": 51
       },
       "details": {
-        "composite_score": "Technical score 56/100 \u2014 RSI 67, volume 13.2x avg. Swing Trade signal."
+        "composite_score": "Technical score 51/100 \u2014 RSI 24, volume 14.0x avg. Position Trade signal."
       }
     },
     {
       "rank": 3,
-      "ticker": "CWEB.TO",
-      "name": "Charlotte's Web Holdings, Inc.",
+      "ticker": "S.TO",
+      "name": "Sherritt International Corporation",
       "score": 50,
-      "price": 0.375,
-      "market_cap": 101924288,
+      "price": 0.26,
+      "market_cap": 183031520,
       "strategy": "Swing Trade",
       "exchange": "TSX",
       "scores": {
         "composite_score": 50
       },
       "details": {
-        "composite_score": "Technical score 50/100 \u2014 RSI 65, volume 3.2x avg. Swing Trade signal."
+        "composite_score": "Technical score 50/100 \u2014 RSI 68, volume 2.3x avg. Swing Trade signal."
       }
     },
     {
       "rank": 4,
-      "ticker": "QNC.V",
-      "name": "Quantum eMotion Corp.",
+      "ticker": "ONE.V",
+      "name": "01 Quantum Inc.",
       "score": 49,
-      "price": 1.59,
-      "market_cap": 362584768,
+      "price": 0.48,
+      "market_cap": 52625464,
       "strategy": "Swing Trade",
       "exchange": "TSX-V",
       "scores": {
         "composite_score": 49
       },
       "details": {
-        "composite_score": "Technical score 49/100 \u2014 RSI 57, volume 3.4x avg. Swing Trade signal."
+        "composite_score": "Technical score 49/100 \u2014 RSI 58, volume 4.0x avg. Swing Trade signal."
       }
     },
     {
       "rank": 5,
-      "ticker": "WI.V",
-      "name": "The Western Investment Company of Canada Limited",
-      "score": 47,
-      "price": 1.42,
-      "market_cap": 237228048,
-      "strategy": "Position Trade",
+      "ticker": "ADY.V",
+      "name": "Adyton Resources Corporation",
+      "score": 48,
+      "price": 0.41,
+      "market_cap": 130386824,
+      "strategy": "Swing Trade",
       "exchange": "TSX-V",
       "scores": {
-        "composite_score": 47
+        "composite_score": 48
       },
       "details": {
-        "composite_score": "Technical score 47/100 \u2014 RSI 61, volume 2.0x avg. Position Trade signal."
+        "composite_score": "Technical score 48/100 \u2014 RSI 69, volume 1.3x avg. Swing Trade signal."
       }
     },
     {
       "rank": 6,
-      "ticker": "KITS.TO",
-      "name": "Kits Eyecare Ltd.",
-      "score": 47,
-      "price": 19.44,
-      "market_cap": 660314816,
+      "ticker": "OGO.V",
+      "name": "Organto Foods Inc.",
+      "score": 46,
+      "price": 0.35,
+      "market_cap": 66491920,
       "strategy": "Position Trade",
-      "exchange": "TSX",
+      "exchange": "TSX-V",
       "scores": {
-        "composite_score": 47
+        "composite_score": 46
       },
       "details": {
-        "composite_score": "Technical score 47/100 \u2014 RSI 60, volume 1.3x avg. Position Trade signal."
+        "composite_score": "Technical score 46/100 \u2014 RSI 61, volume 1.8x avg. Position Trade signal."
       }
     },
     {
       "rank": 7,
-      "ticker": "THNC.TO",
-      "name": "Thinkific Labs Inc.",
+      "ticker": "NURS.V",
+      "name": "Hydreight Technologies Inc.",
       "score": 44,
-      "price": 2.51,
-      "market_cap": 169213696,
+      "price": 3.84,
+      "market_cap": 206041456,
       "strategy": "Position Trade",
-      "exchange": "TSX",
+      "exchange": "TSX-V",
       "scores": {
         "composite_score": 44
       },
       "details": {
-        "composite_score": "Technical score 44/100 \u2014 RSI 65, volume 0.5x avg. Position Trade signal."
+        "composite_score": "Technical score 44/100 \u2014 RSI 67, volume 1.3x avg. Position Trade signal."
       }
     },
     {
       "rank": 8,
-      "ticker": "DNG.TO",
-      "name": "Dynacor Group Inc.",
+      "ticker": "SM.V",
+      "name": "Sierra Madre Gold and Silver Ltd.",
       "score": 44,
-      "price": 5.75,
-      "market_cap": 241205440,
+      "price": 1.23,
+      "market_cap": 321396128,
       "strategy": "Position Trade",
-      "exchange": "TSX",
+      "exchange": "TSX-V",
       "scores": {
         "composite_score": 44
       },
       "details": {
-        "composite_score": "Technical score 44/100 \u2014 RSI 63, volume 0.5x avg. Position Trade signal."
+        "composite_score": "Technical score 44/100 \u2014 RSI 52, volume 1.1x avg. Position Trade signal."
       }
     },
     {
       "rank": 9,
-      "ticker": "APM.TO",
-      "name": "Andean Precious Metals Corp.",
-      "score": 43,
-      "price": 4.95,
-      "market_cap": 733316288,
+      "ticker": "THX.V",
+      "name": "Thor Explorations Ltd.",
+      "score": 44,
+      "price": 1.03,
+      "market_cap": 686570304,
       "strategy": "Position Trade",
-      "exchange": "TSX",
+      "exchange": "TSX-V",
       "scores": {
-        "composite_score": 43
+        "composite_score": 44
       },
       "details": {
-        "composite_score": "Technical score 43/100 \u2014 RSI 55, volume 3.1x avg. Position Trade signal."
+        "composite_score": "Technical score 44/100 \u2014 RSI 57, volume 0.5x avg. Position Trade signal."
       }
     },
     {
       "rank": 10,
-      "ticker": "XLY.TO",
-      "name": "Auxly Cannabis Group Inc.",
-      "score": 41,
-      "price": 3.98,
-      "market_cap": 408758848,
+      "ticker": "CVO.TO",
+      "name": "Coveo Solutions Inc.",
+      "score": 42,
+      "price": 4.91,
+      "market_cap": 438666784,
       "strategy": "Position Trade",
       "exchange": "TSX",
       "scores": {
-        "composite_score": 41
+        "composite_score": 42
       },
       "details": {
-        "composite_score": "Technical score 41/100 \u2014 RSI 65, volume 0.7x avg. Position Trade signal."
+        "composite_score": "Technical score 42/100 \u2014 RSI 58, volume 0.8x avg. Position Trade signal."
       }
     }
   ],
   "previous": [
     {
-      "ticker": "DNG.TO"
+      "ticker": "ADY.V"
     },
     {
-      "ticker": "MLP.V"
+      "ticker": "ROS.V"
     },
     {
-      "ticker": "THNC.TO"
+      "ticker": "CWEB.TO"
+    },
+    {
+      "ticker": "QNC.V"
     },
     {
       "ticker": "WI.V"
@@ -179,22 +182,119 @@
       "ticker": "KITS.TO"
     },
     {
-      "ticker": "SM.V"
+      "ticker": "THNC.TO"
     },
     {
-      "ticker": "MDP.TO"
+      "ticker": "DNG.TO"
     },
     {
-      "ticker": "GG.V"
+      "ticker": "APM.TO"
     },
     {
-      "ticker": "IPT.V"
-    },
-    {
-      "ticker": "SIG.V"
+      "ticker": "XLY.TO"
     }
   ],
   "history": [
+    {
+      "run_date": "2026-12-04",
+      "ticker": "KITS.TO",
+      "name": "Kits Eyecare Ltd.",
+      "rank": 1,
+      "score": 62,
+      "price_at_recommendation": 20.68,
+      "strategy": "Swing Trade",
+      "exchange": "TSX"
+    },
+    {
+      "run_date": "2026-12-04",
+      "ticker": "GG.V",
+      "name": "Golconda Gold Ltd.",
+      "rank": 2,
+      "score": 51,
+      "price_at_recommendation": 1.83,
+      "strategy": "Position Trade",
+      "exchange": "TSX-V"
+    },
+    {
+      "run_date": "2026-12-04",
+      "ticker": "S.TO",
+      "name": "Sherritt International Corporation",
+      "rank": 3,
+      "score": 50,
+      "price_at_recommendation": 0.26,
+      "strategy": "Swing Trade",
+      "exchange": "TSX"
+    },
+    {
+      "run_date": "2026-12-04",
+      "ticker": "ONE.V",
+      "name": "01 Quantum Inc.",
+      "rank": 4,
+      "score": 49,
+      "price_at_recommendation": 0.48,
+      "strategy": "Swing Trade",
+      "exchange": "TSX-V"
+    },
+    {
+      "run_date": "2026-12-04",
+      "ticker": "ADY.V",
+      "name": "Adyton Resources Corporation",
+      "rank": 5,
+      "score": 48,
+      "price_at_recommendation": 0.41,
+      "strategy": "Swing Trade",
+      "exchange": "TSX-V"
+    },
+    {
+      "run_date": "2026-12-04",
+      "ticker": "OGO.V",
+      "name": "Organto Foods Inc.",
+      "rank": 6,
+      "score": 46,
+      "price_at_recommendation": 0.35,
+      "strategy": "Position Trade",
+      "exchange": "TSX-V"
+    },
+    {
+      "run_date": "2026-12-04",
+      "ticker": "NURS.V",
+      "name": "Hydreight Technologies Inc.",
+      "rank": 7,
+      "score": 44,
+      "price_at_recommendation": 3.84,
+      "strategy": "Position Trade",
+      "exchange": "TSX-V"
+    },
+    {
+      "run_date": "2026-12-04",
+      "ticker": "SM.V",
+      "name": "Sierra Madre Gold and Silver Ltd.",
+      "rank": 8,
+      "score": 44,
+      "price_at_recommendation": 1.23,
+      "strategy": "Position Trade",
+      "exchange": "TSX-V"
+    },
+    {
+      "run_date": "2026-12-04",
+      "ticker": "THX.V",
+      "name": "Thor Explorations Ltd.",
+      "rank": 9,
+      "score": 44,
+      "price_at_recommendation": 1.03,
+      "strategy": "Position Trade",
+      "exchange": "TSX-V"
+    },
+    {
+      "run_date": "2026-12-04",
+      "ticker": "CVO.TO",
+      "name": "Coveo Solutions Inc.",
+      "rank": 10,
+      "score": 42,
+      "price_at_recommendation": 4.91,
+      "strategy": "Position Trade",
+      "exchange": "TSX"
+    },
     {
       "run_date": "2026-12-01",
       "ticker": "ADY.V",
